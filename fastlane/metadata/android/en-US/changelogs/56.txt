@@ -1,0 +1,4 @@
+* Fix some are unable to log Into X account.
+* Make links in profile header clickable.
+* Fix the profile saved tab endless scroll.
+* Fix in profile lists when scrolling down to show an icon that allows to jump back to the top.

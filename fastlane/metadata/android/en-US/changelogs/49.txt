@@ -1,0 +1,3 @@
+* Fix with a workaround the login page for /e/os.
+* Fix the tweet requests when clicking on a tweet.
+* Temporarily disable the buggy video fullscreen.

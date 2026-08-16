@@ -1,0 +1,2 @@
+* Update packages to their latest versions.
+* Implement a new way to log (via the X web page, inspired by QuaX).

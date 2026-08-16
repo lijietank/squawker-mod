@@ -1,0 +1,2 @@
+* Fix the jump to first tweet in tweet detail thread.
+* Fix the repetition of tweets in tweet chain of a user.

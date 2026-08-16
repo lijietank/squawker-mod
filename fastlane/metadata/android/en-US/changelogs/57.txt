@@ -1,0 +1,2 @@
+* Fix the performance of video startup time.
+* Removed the dependency on external x-client-transaction-id generator (Thanks to the QuaX project).
